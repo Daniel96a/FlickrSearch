@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "76F5BC07-7E18-41CD-9CE2-C33100062CF8",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:FlickrSearch.xcodeproj",
+      "identifier" : "6DA704912F3E69EB0085EE4E",
+      "name" : "FlickrSearch"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:FlickrSearch.xcodeproj",
+        "identifier" : "6DA7049E2F3E69ED0085EE4E",
+        "name" : "FlickrSearchTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:FlickrSearch.xcodeproj",
+        "identifier" : "6DA704A82F3E69ED0085EE4E",
+        "name" : "FlickrSearchUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
